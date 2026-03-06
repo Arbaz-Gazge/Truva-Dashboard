@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truva Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-chart-line"></i>
+                <span>Truva Insights</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-th-large"></i> Overview</a></li>
+                    <li><a href="#"><i class="fas fa-user-tie"></i> Agents</a></li>
+                    <li><a href="#"><i class="fas fa-bullhorn"></i> Campaigns</a></li>
+                    <li><a href="#"><i class="fas fa-file-export"></i> Reports</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Version 1.0.0</p>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <div class="header-title">
+                    <h1>Marketing Dashboard</h1>
+                    <p>Analysis of February 2026 Lead Data</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search leads...">
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Arbaz&background=6366f1&color=fff" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Summary Cards -->
+            <section class="summary-grid">
+                <div class="card summary-card" id="card-total-leads">
+                    <div class="card-icon indigo"><i class="fas fa-users"></i></div>
+                    <div class="card-info">
+                        <h3>Total Leads</h3>
+                        <h2 id="total-leads-val">0</h2>
+                        <span class="trend up"><i class="fas fa-arrow-up"></i> 12.5%</span>
+                    </div>
+                </div>
+                <div class="card summary-card" id="card-qualified">
+                    <div class="card-icon emerald"><i class="fas fa-check-circle"></i></div>
+                    <div class="card-info">
+                        <h3>Qualified</h3>
+                        <h2 id="qualified-val">0</h2>
+                        <span class="trend up"><i class="fas fa-arrow-up"></i> 8.2%</span>
+                    </div>
+                </div>
+                <div class="card summary-card" id="card-conversion">
+                    <div class="card-icon amber"><i class="fas fa-percentage"></i></div>
+                    <div class="card-info">
+                        <h3>Conv. Rate</h3>
+                        <h2 id="conversion-val">0%</h2>
+                        <span class="trend down"><i class="fas fa-arrow-down"></i> 2.1%</span>
+                    </div>
+                </div>
+                <div class="card summary-card" id="card-talktime">
+                    <div class="card-icon rose"><i class="fas fa-clock"></i></div>
+                    <div class="card-info">
+                        <h3>Avg Talk Time</h3>
+                        <h2 id="talktime-val">0s</h2>
+                        <span class="trend flat"><i class="fas fa-minus"></i> 0%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Charts Section -->
+            <section class="charts-grid">
+                <div class="card chart-card large">
+                    <div class="card-header">
+                        <h3>Weekly Lead Volume</h3>
+                        <div class="card-options"><i class="fas fa-ellipsis-v"></i></div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="weeklyTrendChart"></canvas>
+                    </div>
+                </div>
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <h3>Lead Sources</h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="sourcesChart"></canvas>
+                    </div>
+                </div>
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <h3>Disposition Breakdown</h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="dispositionChart"></canvas>
+                    </div>
+                </div>
+                <div class="card chart-card large">
+                    <div class="card-header">
+                        <h3>Agent Performance</h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="agentChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Table Section -->
+            <section class="recent-leads">
+                <div class="card table-card">
+                    <div class="card-header">
+                        <h3>Recent Leads (Master Feb)</h3>
+                        <button class="btn btn-secondary">View All</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Lead ID</th>
+                                    <th>Customer Name</th>
+                                    <th>Agent</th>
+                                    <th>Status</th>
+                                    <th>Call Time</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="leads-body">
+                                <!-- Data will be injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

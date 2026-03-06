@@ -1,0 +1,828 @@
+{
+  "summary": {
+    "totalLeads": 1587,
+    "qualifiedLeads": 924,
+    "avgTalkTime": "0.0s",
+    "conversionRate": "58.2%"
+  },
+  "sources": {
+    "labels": [
+      "meta",
+      "WhatsApp",
+      "google_ads",
+      "Offline Branding",
+      "Website",
+      "Paid Ads (Unattributed)",
+      "Housing",
+      "Society WA Groups",
+      "Magicbricks",
+      "Other",
+      "99Acres",
+      "Whatsapp",
+      "IG",
+      "google",
+      "Seller Referral",
+      "Word of Mouth",
+      "meta-SiteLink",
+      "Society Data",
+      "Referral",
+      "Society Management App",
+      "Nobroker"
+    ],
+    "values": [
+      694,
+      275,
+      20,
+      40,
+      128,
+      97,
+      73,
+      41,
+      40,
+      66,
+      62,
+      6,
+      14,
+      3,
+      3,
+      15,
+      1,
+      1,
+      5,
+      2,
+      1
+    ]
+  },
+  "campaigns": {
+    "labels": [
+      "EETRUVA"
+    ],
+    "values": [
+      1587
+    ]
+  },
+  "dispositions": {
+    "labels": [
+      "Qualified",
+      "Attempted To Contact",
+      "Call Later",
+      "Not Qualified",
+      "Busy Auto",
+      "Call Back Hold",
+      "-",
+      "No Answer AutoDial",
+      "Not Disposed"
+    ],
+    "values": [
+      396,
+      487,
+      63,
+      387,
+      175,
+      2,
+      43,
+      27,
+      7
+    ]
+  },
+  "agents": {
+    "labels": [
+      "EXP-EDGE7003",
+      "EXP-EDGE7001",
+      "EXP-EDGE7005",
+      "EXP-EDGE7004",
+      "Outbound Auto Dial"
+    ],
+    "calls": [
+      412,
+      327,
+      351,
+      311,
+      186
+    ],
+    "qualified": [
+      259,
+      202,
+      217,
+      197,
+      49
+    ]
+  },
+  "weekly": {
+    "labels": [
+      "Week 6",
+      "Week 7",
+      "Week 8",
+      "Week 9"
+    ],
+    "values": [
+      456,
+      206,
+      585,
+      340
+    ]
+  },
+  "recentLeads": [
+    {
+      "id": 1770204840,
+      "name": "Manoj Ghosalkar",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/4/2026 10:33 pm"
+    },
+    {
+      "id": 1770965379,
+      "name": "Kiran Navalakhe",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7003",
+      "time": "2/13/2026 12:19"
+    },
+    {
+      "id": 1771222592,
+      "name": "Shachin sharma",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7003",
+      "time": "2/16/2026 11:46"
+    },
+    {
+      "id": 1771647967,
+      "name": "hema harshwal",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7001",
+      "time": "2/21/2026 9:56"
+    },
+    {
+      "id": 1771770393,
+      "name": "Rajat Suri",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7003",
+      "time": "2/22/2026 19:56"
+    },
+    {
+      "id": 1772031528,
+      "name": "Nikeeta Jaisswal",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7003",
+      "time": "2/25/2026 20:28"
+    },
+    {
+      "id": 1772172795,
+      "name": "Ice n fire",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/27/2026 11:43"
+    },
+    {
+      "id": 1770101476,
+      "name": "Himanshu Bhansali",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/3/2026 05:50 pm"
+    },
+    {
+      "id": 1770273797,
+      "name": "Priti .",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/5/2026 05:43 pm"
+    },
+    {
+      "id": 1770625919,
+      "name": "S S",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/9/2026 07:31 pm"
+    },
+    {
+      "id": 1771068455,
+      "name": "Rajesh Rajan",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/14/2026 16:57"
+    },
+    {
+      "id": 1771507197,
+      "name": "Danashrri Rughwani",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7003",
+      "time": "2/19/2026 18:49"
+    },
+    {
+      "id": 1772101219,
+      "name": "Hari mouryahari77@gmail.com",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7004",
+      "time": "2/26/2026 15:50"
+    },
+    {
+      "id": 1771477024,
+      "name": "Isha",
+      "status": "Busy Auto",
+      "agent": "Outbound Auto Dial",
+      "time": "2/19/2026 10:27"
+    },
+    {
+      "id": 1770893405,
+      "name": "Nitin Sharma",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7005",
+      "time": "2/12/2026 09:50 pm"
+    },
+    {
+      "id": 1771658034,
+      "name": "Tosha Dubey",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 12:43"
+    },
+    {
+      "id": 1771670796,
+      "name": "Sunita 🇮🇳❣️",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 16:16"
+    },
+    {
+      "id": 1771648518,
+      "name": "Amit Raj",
+      "status": "Call Back Hold",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 10:05"
+    },
+    {
+      "id": 1771931382,
+      "name": "Ratna Sharma",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/24/2026 16:39"
+    },
+    {
+      "id": 1771907935,
+      "name": "Ashish Nagrare",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/24/2026 10:08"
+    },
+    {
+      "id": 1771939304,
+      "name": "Mehul Gala",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/24/2026 18:51"
+    },
+    {
+      "id": 1772101592,
+      "name": "rekha n",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/26/2026 15:56"
+    },
+    {
+      "id": 1772180505,
+      "name": "Afzal Khan",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/27/2026 13:51"
+    },
+    {
+      "id": 1770274307,
+      "name": "Barkha",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7003",
+      "time": "2/5/2026 05:50 pm"
+    },
+    {
+      "id": 1770806702,
+      "name": "Aashiish Kadam",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/11/2026 09:44 pm"
+    },
+    {
+      "id": 1770989469,
+      "name": "Abhishek T",
+      "status": "Qualified",
+      "agent": "Outbound Auto Dial",
+      "time": "2/13/2026 19:01"
+    },
+    {
+      "id": 1771492923,
+      "name": "Chandra Aravamuthan",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/19/2026 14:52"
+    },
+    {
+      "id": 1771566831,
+      "name": "Nisar Chaudhary",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/20/2026 11:23"
+    },
+    {
+      "id": 1771662254,
+      "name": "Amith Bhel",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 13:54"
+    },
+    {
+      "id": 1771740038,
+      "name": "Swastik Sen",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/22/2026 11:30"
+    },
+    {
+      "id": 1771646775,
+      "name": "Atish Shelar",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 9:36"
+    },
+    {
+      "id": 1771645763,
+      "name": "Rohit Katyal",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 9:19"
+    },
+    {
+      "id": 1771660106,
+      "name": "Akbar sayed",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 13:18"
+    },
+    {
+      "id": 1771742848,
+      "name": "Mondkar Vijay",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/22/2026 12:17"
+    },
+    {
+      "id": 1771835865,
+      "name": "Prem Kumar",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/23/2026 14:07"
+    },
+    {
+      "id": 1771926355,
+      "name": "Sidd",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/24/2026 15:15"
+    },
+    {
+      "id": 1772100639,
+      "name": "Madan Ekbote",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/26/2026 15:40"
+    },
+    {
+      "id": 1772078274,
+      "name": "Mahesh Patel",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7001",
+      "time": "2/26/2026 9:27"
+    },
+    {
+      "id": 1772165650,
+      "name": "Viplove",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/27/2026 9:44"
+    },
+    {
+      "id": 1772170817,
+      "name": "Meenakshi",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/27/2026 11:10"
+    },
+    {
+      "id": 1772176900,
+      "name": "Khyati .",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/27/2026 12:51"
+    },
+    {
+      "id": 1770206434,
+      "name": "test",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/4/2026 11:00 pm"
+    },
+    {
+      "id": 1770128050,
+      "name": "Arviii",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "3/3/2026 01:13 am"
+    },
+    {
+      "id": 1770968145,
+      "name": "Abhir Khanna",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/13/2026 13:05"
+    },
+    {
+      "id": 1771138610,
+      "name": "Harin Gada",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/15/2026 12:26"
+    },
+    {
+      "id": 1771338215,
+      "name": "Sanjay Shah",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/17/2026 19:53"
+    },
+    {
+      "id": 1771472716,
+      "name": "Arvind Bind",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/19/2026 9:15"
+    },
+    {
+      "id": 1771563758,
+      "name": "Shom V",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/20/2026 10:32"
+    },
+    {
+      "id": 1771489288,
+      "name": "Shambhu Pathak",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/19/2026 13:51"
+    },
+    {
+      "id": 1771571569,
+      "name": "Priyanka Gawhane",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/20/2026 12:42"
+    },
+    {
+      "id": 1771490345,
+      "name": "Keval dhadhi",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/19/2026 14:09"
+    },
+    {
+      "id": 1771502032,
+      "name": "Tejas Mehta",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/19/2026 17:23"
+    },
+    {
+      "id": 1771489950,
+      "name": "Amit Choubey",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7005",
+      "time": "2/19/2026 14:02"
+    },
+    {
+      "id": 1771581582,
+      "name": "Ashwati Prakash",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/20/2026 15:29"
+    },
+    {
+      "id": 1771670053,
+      "name": "Aditi Bhandari",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 16:04"
+    },
+    {
+      "id": 1771654450,
+      "name": "Sunil Talreja",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/21/2026 11:44"
+    },
+    {
+      "id": 1771768369,
+      "name": "Copper Earthing",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/22/2026 19:22"
+    },
+    {
+      "id": 1771819538,
+      "name": "Sunil G",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/23/2026 9:35"
+    },
+    {
+      "id": 1771932972,
+      "name": "Vtthal C Harer",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/24/2026 17:06"
+    },
+    {
+      "id": 1771929288,
+      "name": "Sunil Sahni",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/24/2026 16:04"
+    },
+    {
+      "id": 1771909035,
+      "name": "Akila Prabhu",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/24/2026 10:27"
+    },
+    {
+      "id": 1772018682,
+      "name": "Niraj Ved",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/25/2026 16:54"
+    },
+    {
+      "id": 1772014602,
+      "name": "Vinod Yadav",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/25/2026 15:46"
+    },
+    {
+      "id": 1772011681,
+      "name": "Sid",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/25/2026 14:58"
+    },
+    {
+      "id": 1772023153,
+      "name": "Deepak Shetty",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/25/2026 18:09"
+    },
+    {
+      "id": 1772078946,
+      "name": "Abhay Arora",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/26/2026 9:39"
+    },
+    {
+      "id": 1772102868,
+      "name": "ghanshyamchugh79",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7005",
+      "time": "2/26/2026 16:17"
+    },
+    {
+      "id": 1772031603,
+      "name": "Supriya Supriya",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7003",
+      "time": "2/25/2026 20:30"
+    },
+    {
+      "id": 1772167322,
+      "name": "Soma Patra",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/27/2026 10:12"
+    },
+    {
+      "id": 1770376564,
+      "name": "Pralipta",
+      "status": "Qualified",
+      "agent": "Outbound Auto Dial",
+      "time": "2/6/2026 10:15 pm"
+    },
+    {
+      "id": 1770290319,
+      "name": "DP mishra",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7004",
+      "time": "2/5/2026 10:18 pm"
+    },
+    {
+      "id": 1770801413,
+      "name": "Namrata Kaur Studio NODE",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7001",
+      "time": "2/11/2026 08:16 pm"
+    },
+    {
+      "id": 1771152650,
+      "name": "Prosenjit Ghosh",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/15/2026 16:20"
+    },
+    {
+      "id": 1771303203,
+      "name": "Shipra Acharya",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/17/2026 10:10"
+    },
+    {
+      "id": 1771424752,
+      "name": "James",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/18/2026 19:55"
+    },
+    {
+      "id": 1771489904,
+      "name": "Rajesh Anchan",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/19/2026 14:01"
+    },
+    {
+      "id": 1771560054,
+      "name": "Smita Shrivastava",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/20/2026 9:30"
+    },
+    {
+      "id": 1771646137,
+      "name": "Anupama Soni",
+      "status": "Attempted To Contact",
+      "agent": "EXP-EDGE7001",
+      "time": "2/21/2026 9:25"
+    },
+    {
+      "id": 1772180515,
+      "name": "Chandan Singh",
+      "status": "Busy Auto",
+      "agent": "Outbound Auto Dial",
+      "time": "2/27/2026 13:51"
+    },
+    {
+      "id": 1771845423,
+      "name": "Prakash Sangle",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/23/2026 16:47"
+    },
+    {
+      "id": 1772031848,
+      "name": "SUPRIYA MENON",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/25/2026 20:34"
+    },
+    {
+      "id": 1772192577,
+      "name": "Harsharan",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7003",
+      "time": "2/27/2026 17:12"
+    },
+    {
+      "id": 1772182873,
+      "name": "Deepak Goel",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/27/2026 14:31"
+    },
+    {
+      "id": 1769519901,
+      "name": "Virat",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "1/27/2026 18:48"
+    },
+    {
+      "id": 1770015569,
+      "name": "truva business",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/2/2026 05:59 pm"
+    },
+    {
+      "id": 1770632348,
+      "name": "Ankur",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7001",
+      "time": "2/9/2026 09:19 pm"
+    },
+    {
+      "id": 1770632348,
+      "name": "Abhishek gautam",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7001",
+      "time": "2/9/2026 09:19 pm"
+    },
+    {
+      "id": 1770637368,
+      "name": "Rupz.. 😘",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/9/2026 10:42 pm"
+    },
+    {
+      "id": 1771238458,
+      "name": "Anil Arora",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/16/2026 16:10"
+    },
+    {
+      "id": 1771567020,
+      "name": "Latha Iyer",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/20/2026 11:27"
+    },
+    {
+      "id": 1771829276,
+      "name": "Mithali Debnath",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7004",
+      "time": "2/21/2026 9:26"
+    },
+    {
+      "id": 1771751340,
+      "name": "Payal Kalyanyri",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/22/2026 14:39"
+    },
+    {
+      "id": 1771747857,
+      "name": "Bhaskar",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/22/2026 13:40"
+    },
+    {
+      "id": 1771819798,
+      "name": "Deepa U",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7005",
+      "time": "2/23/2026 9:39"
+    },
+    {
+      "id": 1771940636,
+      "name": "Ritvika Vitekar- Amkar",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/24/2026 19:13"
+    },
+    {
+      "id": 1771906375,
+      "name": "Varun",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/24/2026 9:42"
+    },
+    {
+      "id": 1772017394,
+      "name": "Aa Vb",
+      "status": "Qualified",
+      "agent": "EXP-EDGE7003",
+      "time": "2/25/2026 16:33"
+    },
+    {
+      "id": 1772192882,
+      "name": "Shrikant Gupta?",
+      "status": "Call Later",
+      "agent": "EXP-EDGE7003",
+      "time": "2/27/2026 17:18"
+    },
+    {
+      "id": 1772166546,
+      "name": "Smriti Sharma",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7005",
+      "time": "2/27/2026 9:59"
+    },
+    {
+      "id": 1770274757,
+      "name": "Mukesh Agarwal",
+      "status": "Not Qualified",
+      "agent": "EXP-EDGE7001",
+      "time": "2/5/2026 05:59 pm"
+    }
+  ],
+  "lastUpdated": "2026-03-06T05:31:43.007Z"
+}
